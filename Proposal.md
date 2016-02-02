@@ -1,1 +1,1 @@
-This is our Proposal.
+![Debt Free Living Proposal 2016 UVU Senior Project](http://www.russannjohnson.com/images/DFL_Proposal_V1.5.pdf#page=1)This is our Proposal.
